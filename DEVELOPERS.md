@@ -2,8 +2,15 @@
 
 ## Збірка
 
-Потрібні Python 3.10+, Pillow 12 та Python 2.7 для компіляції необов’язкового
-runtime-fallback. Приклад:
+Потрібні Python 3.11+, Pillow 13.0.0 та Python 2.7 для компіляції необов’язкового
+runtime-fallback. Встановіть залежності тим самим інтерпретатором Python, який
+використовуватимете для збірки:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Приклад збірки:
 
 ```powershell
 $env:PYTHONPATH = "$PWD\src"
