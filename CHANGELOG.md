@@ -1,3 +1,9 @@
+# 0.3.7 — 2026-11-25
+
+- Rebuild 1,266 class-coloured contours and the battle atlas for WoT EU 2.4.2.0 #1000.
+- Add 11 vehicle contours and remove four retired event variants from the packaged set.
+- Preserve icon transparency and dimensions, the native atlas XML/header and all 738,659 non-contour atlas blocks.
+
 # 0.3.6 — 2026-10-14
 
 - Regenerate 1,259 contour icons and the client-specific battle atlas for WoT EU 2.4.1.0 #974; no generator code changes are required.

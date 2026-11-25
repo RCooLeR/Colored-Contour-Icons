@@ -1,0 +1,3 @@
+fb5046cc7d927d2bccbdc2a0efbde18ea27f7a236d7f7aa3c27a338d2f31f940  Colored_Contour_Icons_0.3.7_WoT_2.4.2.0.zip
+96e1785df1d6b81bf714633f13d992fdec8cbaa9e965f9ffbbe7d7d5c42fc681  com.rcooler.colored_contour_icons_0.3.7.wotmod
+b8d797922378dc8206cf99a21727f9273ad0a0a8d3e5fbd625511a6d3999a918  com.rcooler.colored_contour_icons_battle_atlas_0.3.7_wg2.4.2.0.wotmod
