@@ -1,3 +1,8 @@
+# 0.3.8 — 2026-12-02
+
+- Rebuild the battle atlas for WoT EU 2.4.2.1 #1011, including the updated native entry layout.
+- Retain all 1,266 class-coloured contours and preserve the native atlas XML/header and all 738,659 non-contour blocks.
+
 # 0.3.7 — 2026-11-25
 
 - Rebuild 1,266 class-coloured contours and the battle atlas for WoT EU 2.4.2.0 #1000.
