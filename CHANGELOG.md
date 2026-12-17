@@ -1,3 +1,9 @@
+# 0.3.9 — 2026-12-17
+
+- Rebuild the battle atlas for WoT EU 2.4.2.2 #1018. The client moved or resized 1,813 existing atlas entries.
+- Add contours for `sweden-S40_Tornrigg` and `france-F106_Panhard_EBR_75_Mle1954_CFE_W`, bringing the total to 1,268. All 1,266 existing PNGs are unchanged.
+- Preserve the native atlas index, DDS header and all 743,808 blocks outside vehicle contours.
+
 # 0.3.8 — 2026-12-02
 
 - Rebuild the battle atlas for WoT EU 2.4.2.1 #1011, including the updated native entry layout.
